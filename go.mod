@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	github.com/fatih/color v1.18.0
-	golang.org/x/text v0.27.0
+	golang.org/x/text v0.39.0
 	gopkg.in/AlecAivazis/survey.v1 v1.8.8
 )
 
